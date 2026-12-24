@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Native macOS & Linux 3270 / TN3270E / 5250 Terminal Emulator | WND Software</title>
+  <meta name="description" content="Deploy native Apple Silicon macOS and Linux x64/ARM64 TN3270E and TN5250E mainframe terminal emulation via Homebrew Cask, Jamf MDM, .deb, and .rpm.">
+  <link rel="canonical" href="https://wndsoftware.github.io/macos-linux-mainframe-client/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Native macOS & Linux 3270 / TN3270E / 5250 Terminal Emulator | WND Software">
+  <meta property="og:description" content="Deploy native Apple Silicon macOS and Linux x64/ARM64 TN3270E and TN5250E mainframe terminal emulation via Homebrew Cask, Jamf MDM, .deb, and .rpm.">
+  <meta property="og:url" content="https://wndsoftware.github.io/macos-linux-mainframe-client/">
+  <link rel="stylesheet" href="/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Native macOS (Apple Silicon & Intel) and Linux TN3270E / TN5250E Mainframe Terminal Client Reference",
+  "description": "Deploying WND Terminal natively on macOS (Homebrew Cask, Jamf Pro MDM, Apple Silicon) and Linux (.deb/.rpm) to retire Citrix and VDI bastion hosts.",
+  "author": {
+    "@type": "Organization",
+    "name": "WND Software LLC",
+    "url": "https://wndsoftware.com/"
+  }
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="/"><span class="dot"></span>WND Software Technical Reference</a>
+      <nav class="nav-links" aria-label="Technical specifications">
+        <a href="/">Releases &amp; Manifests</a>
+        <a href="/post-quantum-tn3270e/">Post-Quantum TN3270E</a>
+        <a href="/legacy-emulator-migration/">Emulator Migration Matrix</a>
+        <a href="/macos-linux-mainframe-client/">macOS &amp; Linux Clients</a>
+        <a href="https://wndsoftware.com/">wndsoftware.com</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+
+<h1>Native macOS (Apple Silicon) &amp; Linux TN3270E / TN5250E Mainframe Terminal Client</h1>
+<p class="lead">Many legacy IBM Z and IBM i terminal emulators remain Windows-only .NET/Win32 applications, forcing organizations to maintain Citrix farms or Windows RDS bastions just so macOS engineers and Linux operators can open a 3270 or 5250 green screen. <a href="https://wndsoftware.com/tn3270-emulator-mac">WND Terminal for macOS</a> and Linux runs natively with full protocol parity.</p>
+
+<h2>1. macOS Universal Binary &amp; Jamf MDM Deployment</h2>
+<ul>
+  <li><strong>Universal Apple Silicon + Intel Binary:</strong> Compiled natively for M1, M2, M3, M4, and Intel Macs, signed with Apple Developer ID and notarized by Apple.</li>
+  <li><strong>Homebrew Tap Installation:</strong> <code>brew install --cask wndsoftware/tap/wnd-terminal</code> (<a href="https://github.com/wndsoftware/homebrew-tap">wndsoftware/homebrew-tap</a>).</li>
+  <li><strong>Managed Preferences (Jamf Pro / Kandji / Intune):</strong> Lock TN3270E and TN5250E host profiles, TLS certificate pinning, post-quantum ML-KEM policies, and clipboard/SSN masking rules via standard <code>com.wndsoftware.terminal</code> configuration profiles (<a href="https://wndsoftware.com/governance">central fleet governance</a>).</li>
+  <li><strong>Verified Citrix Retirement:</strong> Enterprise retailers have moved 2,800 macOS users off Citrix onto native WND Terminal, retiring 38 Citrix servers and cutting session login time from 45 seconds to 5 seconds (<a href="https://wndsoftware.com/case-studies">read customer case studies</a>).</li>
+</ul>
+
+<h2>2. Linux x86_64 &amp; ARM64 Native Packages</h2>
+<p>Native <code>.deb</code> (Ubuntu, Debian) and <code>.rpm</code> (RHEL, Rocky Linux, Fedora, SUSE) packages deliver identical TN3270E, TN5250E, VT100-VT525, Unisys T27/UTS, IND$FILE, LU1/LU3 printing, <a href="https://wndsoftware.com/ask-wnd">Ask WND</a> local AI screen explanation, and <a href="https://wndsoftware.com/mainframe-errors/">564-code z/OS, CICS, Db2, and IBM i error diagnostics</a> on Linux desktops and ThinOS workstations.</p>
+
+<div class="cta-row">
+  <a class="btn btn-primary" href="https://wndsoftware.com/tn3270-emulator-mac">macOS TN3270 Emulator Guide</a>
+  <a class="btn btn-ghost" href="https://wndsoftware.com/3270-terminal-emulator">3270 Terminal Emulator Specs</a>
+  <a class="btn btn-ghost" href="https://portal.wndsoftware.com/free">Get Free Personal Lab License</a>
+</div>
+
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>Published by <a href="https://wndsoftware.com/">WND Software LLC</a> (5900 Balcones Dr, STE 100, Austin, TX 78731). Public signed binary releases, SHA-256 digests, package manager manifests, and protocol documentation for <a href="https://wndsoftware.com/product">WND Terminal</a>, <a href="https://wndsoftware.com/browser">WND Gateway</a>, and <a href="https://wndsoftware.com/post-quantum">WND Quantum Relay</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

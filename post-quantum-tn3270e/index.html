@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WND Quantum Relay: NIST ML-KEM Post-Quantum TN3270E Spec | WND Software</title>
+  <meta name="description" content="Technical architecture for WND Quantum Relay and WND Terminal: NIST FIPS 203 ML-KEM post-quantum encryption for IBM Z TN3270E and IBM i TN5250E with zero IPLs.">
+  <link rel="canonical" href="https://wndsoftware.github.io/post-quantum-tn3270e/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="WND Quantum Relay: NIST ML-KEM Post-Quantum TN3270E Spec | WND Software">
+  <meta property="og:description" content="Technical architecture for WND Quantum Relay and WND Terminal: NIST FIPS 203 ML-KEM post-quantum encryption for IBM Z TN3270E and IBM i TN5250E with zero IPLs.">
+  <meta property="og:url" content="https://wndsoftware.github.io/post-quantum-tn3270e/">
+  <link rel="stylesheet" href="/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "WND Quantum Relay & Post-Quantum TN3270E / TN5250E Architecture Reference",
+  "description": "Zero-IPL NIST FIPS 203 ML-KEM post-quantum TLS tunneling architecture for IBM Z (TN3270E) and IBM i (TN5250E) mainframe terminal traffic.",
+  "author": {
+    "@type": "Organization",
+    "name": "WND Software LLC",
+    "url": "https://wndsoftware.com/"
+  },
+  "about": "Post-Quantum Mainframe Terminal Emulation"
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="/"><span class="dot"></span>WND Software Technical Reference</a>
+      <nav class="nav-links" aria-label="Technical specifications">
+        <a href="/">Releases &amp; Manifests</a>
+        <a href="/post-quantum-tn3270e/">Post-Quantum TN3270E</a>
+        <a href="/legacy-emulator-migration/">Emulator Migration Matrix</a>
+        <a href="/macos-linux-mainframe-client/">macOS &amp; Linux Clients</a>
+        <a href="https://wndsoftware.com/">wndsoftware.com</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+
+<h1>WND Quantum Relay: Post-Quantum TN3270E &amp; TN5250E Encryption Without Mainframe IPLs</h1>
+<p class="lead"><a href="https://wndsoftware.com/post-quantum">WND Quantum Relay</a> and <a href="https://wndsoftware.com/">WND Terminal</a> protect IBM Z (z/OS, z/VM, z/VSE) TN3270E and IBM i (OS/400) TN5250E terminal traffic against harvest-now, decrypt-later capture using NIST-standardized <strong>FIPS 203 ML-KEM</strong> hybrid key exchange, requiring zero z/OS AT-TLS changes, zero cryptographic card upgrades, and zero mainframe IPLs.</p>
+
+<h2>1. Threat Model: Long-Retention Mainframe Terminal Traffic</h2>
+<p>Financial institutions, healthcare agencies, railroads, and government data centers transmit sensitive customer records, payment screens, CICS transactions, TSO/ISPF administrative commands, and RACF credentials over classical RSA or ECDHE TLS 1.2/1.3 TN3270E connections. Classical key exchanges recorded on enterprise WAN or campus segments today can be decrypted retroactively once cryptographically relevant quantum computers mature, exposing long-lived personal and regulatory data under CNSA 2.0, DORA, PCI DSS 4.0, and federal post-quantum migration mandates.</p>
+
+<h2>2. Zero-Disruption Split-Termination Topology</h2>
+<pre><code>[ WND Terminal Client (Windows / macOS / Linux) or Browser ]
+        |
+        |  TLS 1.3 + Hybrid X25519MLKEM768 (NIST FIPS 203 ML-KEM)
+        |  Traverses WAN, VPN, campus, and zero-trust segments
+        v
+[ WND Quantum Relay / WND Gateway (Customer-Hosted DMZ or Mainframe VLAN) ]
+        |
+        |  Existing Classical AT-TLS / TLS 1.2 or 1.3 TN3270E / TN5250E
+        |  Adjacent to z/OS Communications Server or IBM i Telnet Server
+        v
+[ IBM Z (z/OS TN3270E Telnet Server) / IBM i (TN5250E) ]</code></pre>
+
+<ul>
+  <li><strong>Zero z/OS or IBM i Host Changes:</strong> Mainframe LPARs keep their existing AT-TLS policies, RACF keyrings, LU pool assignments, and PassTicket flows untouched.</li>
+  <li><strong>Drop-In Sidecar for Existing Emulators:</strong> Standalone <a href="https://wndsoftware.com/post-quantum">WND Quantum Relay</a> ($31 down to $5.38 per user per year) can also protect third-party desktop emulators during phased migrations, while full <a href="https://wndsoftware.com/3270-terminal-emulator">WND Terminal</a> ($62 down to $10.75 per user per year) builds hybrid post-quantum key exchange directly into the native Windows, macOS, and Linux client.</li>
+  <li><strong>Pilot in Under One Hour:</strong> Security teams can validate hybrid ML-KEM handshakes in Wireshark against a non-production test LPAR without touching production terminal users (<a href="https://wndsoftware.com/blog/post-quantum-3270-pilot">read the Post-Quantum 3270 Pilot field note</a>).</li>
+</ul>
+
+<h2>3. Related Security &amp; Compliance References</h2>
+<ul>
+  <li><a href="https://wndsoftware.com/post-quantum">Post-Quantum Encryption for IBM Z and IBM i (WND Software)</a></li>
+  <li><a href="https://wndsoftware.com/security-review">CSO Security Review Packet, Architecture Whitepaper &amp; SPDX SBOM</a></li>
+  <li><a href="https://wndsoftware.com/terminal-emulator-security">Enterprise Terminal Emulator Security &amp; Audit Controls</a></li>
+  <li><a href="https://wndsoftware.com/session-recording">Tamper-Evident Signed Mainframe Session Recording &amp; SIEM Streaming</a></li>
+</ul>
+
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>Published by <a href="https://wndsoftware.com/">WND Software LLC</a> (5900 Balcones Dr, STE 100, Austin, TX 78731). Public signed binary releases, SHA-256 digests, package manager manifests, and protocol documentation for <a href="https://wndsoftware.com/product">WND Terminal</a>, <a href="https://wndsoftware.com/browser">WND Gateway</a>, and <a href="https://wndsoftware.com/post-quantum">WND Quantum Relay</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

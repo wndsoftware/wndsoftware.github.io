@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WND Terminal: Mainframe Terminal Emulator Releases & Specs | WND Software</title>
+  <meta name="description" content="Official signed binary releases, SHA-256 digests, Homebrew manifestations, and TN3270E / TN5250E / NIST ML-KEM post-quantum specifications for WND Terminal.">
+  <link rel="canonical" href="https://wndsoftware.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="WND Terminal: Mainframe Terminal Emulator Releases & Specs | WND Software">
+  <meta property="og:description" content="Official signed binary releases, SHA-256 digests, Homebrew manifestations, and TN3270E / TN5250E / NIST ML-KEM post-quantum specifications for WND Terminal.">
+  <meta property="og:url" content="https://wndsoftware.github.io/">
+  <link rel="stylesheet" href="/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "WND Terminal",
+  "alternateName": "WND Terminal Emulator",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Windows 10/11, Windows Server, macOS (Apple Silicon and Intel), Linux (x64 and ARM64), Web Browser",
+  "softwareVersion": "1.0.927",
+  "url": "https://wndsoftware.com/",
+  "downloadUrl": "https://wndsoftware.com/try-full-version",
+  "publisher": {
+    "@type": "Organization",
+    "name": "WND Software LLC",
+    "url": "https://wndsoftware.com/"
+  },
+  "offers": {
+    "@type": "AggregateOffer",
+    "priceCurrency": "USD",
+    "lowPrice": "10.75",
+    "highPrice": "62.00"
+  }
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="/"><span class="dot"></span>WND Software Technical Reference</a>
+      <nav class="nav-links" aria-label="Technical specifications">
+        <a href="/">Releases &amp; Manifests</a>
+        <a href="/post-quantum-tn3270e/">Post-Quantum TN3270E</a>
+        <a href="/legacy-emulator-migration/">Emulator Migration Matrix</a>
+        <a href="/macos-linux-mainframe-client/">macOS &amp; Linux Clients</a>
+        <a href="https://wndsoftware.com/">wndsoftware.com</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+
+<h1>WND Terminal: Enterprise Mainframe Terminal Emulator Releases, Checksums &amp; Technical Specifications</h1>
+<p class="lead">Open distribution manifests, SHA-256 cryptographic checksums, and wire-protocol specifications for <a href="https://wndsoftware.com/">WND Terminal</a> (v1.0.927), the cross-platform enterprise <strong>mainframe terminal emulator</strong> for IBM Z (<a href="https://wndsoftware.com/3270-terminal-emulator">3270 terminal emulator &amp; TN3270E client</a>), IBM i and AS/400 (<a href="https://wndsoftware.com/5250-emulator-windows">5250 terminal emulator &amp; TN5250E client</a>), UNIX/Linux (VT100, VT220, VT420, VT525), and Unisys (T27 and UTS) host systems.</p>
+
+<div class="cta-row">
+  <a class="btn btn-primary" href="https://wndsoftware.com/try-full-version">Download WND Terminal 30-Day Enterprise Trial</a>
+  <a class="btn btn-ghost" href="https://wndsoftware.com/demo#launch">Launch Live Browser 3270 Demo</a>
+  <a class="btn btn-ghost" href="https://portal.wndsoftware.com/free">Free Personal &amp; Home-Lab License</a>
+</div>
+
+<h2>Signed Release Artifacts &amp; SHA-256 Digests (v1.0.927)</h2>
+<p>Every <a href="https://wndsoftware.com/product">WND Terminal</a> desktop installer is publisher-signed (Microsoft Authenticode for Windows 10/11 MSI and setup executables; Apple Developer ID notarization for universal Apple Silicon and Intel macOS packages) and mirrored on <a href="https://github.com/wndsoftware/terminal-releases/releases/tag/v1.0.927">wndsoftware/terminal-releases</a>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Platform &amp; Package</th>
+      <th>Architecture &amp; Deployment</th>
+      <th>Direct Artifact &amp; SHA-256 Checksum</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Windows Enterprise MSI</strong><br><a href="https://github.com/wndsoftware/terminal-releases/releases/download/v1.0.927/WND-Terminal-Windows.msi">WND-Terminal-Windows.msi</a></td>
+      <td>Windows 10/11 &amp; Windows Server x64 (Intune, SCCM, Group Policy ADMX)</td>
+      <td><code>fd61f8359e7fe6cee4c2ea01572b37add0cee008ac4bc999ea6b024bf393f64d</code></td>
+    </tr>
+    <tr>
+      <td><strong>Windows Per-User Setup</strong><br><a href="https://github.com/wndsoftware/terminal-releases/releases/download/v1.0.927/WND-Terminal-Windows-setup.exe">WND-Terminal-Windows-setup.exe</a></td>
+      <td>Windows 10/11 x64 Authenticode-signed installer</td>
+      <td><code>cb942643218de91839a721466b8240a08251d3e5f5c3dd6e76de7caa01f982f4</code></td>
+    </tr>
+    <tr>
+      <td><strong>macOS Universal Disk Image</strong><br><a href="https://github.com/wndsoftware/terminal-releases/releases/download/v1.0.927/WND-Terminal-Mac.dmg">WND-Terminal-Mac.dmg</a></td>
+      <td>Native Apple Silicon (M1/M2/M3/M4) &amp; Intel universal binary, Apple notarized (<a href="https://wndsoftware.com/tn3270-emulator-mac">macOS TN3270 emulator guide</a>)</td>
+      <td><code>b2b88c24d95092d20350b651944c2c8cb2c5b524d059fca9e0b293ea78cedc75</code></td>
+    </tr>
+    <tr>
+      <td><strong>Linux Debian / Ubuntu</strong><br><a href="https://github.com/wndsoftware/terminal-releases/releases/download/v1.0.927/WND-Terminal-Linux-x64.deb">WND-Terminal-Linux-x64.deb</a></td>
+      <td>Ubuntu, Debian, Mint x86_64 (<a href="https://github.com/wndsoftware/terminal-releases/releases/download/v1.0.927/WND-Terminal-Linux-arm64.deb">ARM64 .deb</a> also published)</td>
+      <td><code>eba335d45f4b8bf8271a53da0c18bce63010943b4c24a6604900280389b7e51b</code></td>
+    </tr>
+    <tr>
+      <td><strong>Linux RHEL / Fedora / SUSE</strong><br><a href="https://github.com/wndsoftware/terminal-releases/releases/download/v1.0.927/WND-Terminal-Linux-x64.rpm">WND-Terminal-Linux-x64.rpm</a></td>
+      <td>RHEL, Rocky, AlmaLinux, Fedora, openSUSE x86_64 (<a href="https://github.com/wndsoftware/terminal-releases/releases/download/v1.0.927/WND-Terminal-Linux-arm64.rpm">ARM64 .rpm</a> also published)</td>
+      <td><code>01d3478c215272d5f7c62e20007281e8e5a52c39b226864415289340b296764e</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Package Manager Installation (Homebrew &amp; Windows Package Manager)</h2>
+<pre><code># macOS installation via official WND Software Homebrew Tap
+brew install --cask wndsoftware/tap/wnd-terminal
+
+# Windows silent enterprise MSI deployment
+msiexec /i WND-Terminal-Windows.msi /qn</code></pre>
+
+<h2>Architecture Specifications &amp; Migration References</h2>
+<div class="grid">
+  <div class="card">
+    <h3><a href="/post-quantum-tn3270e/">Post-Quantum TN3270E &amp; WND Quantum Relay</a></h3>
+    <p>How <a href="https://wndsoftware.com/post-quantum">WND Quantum Relay</a> wraps TN3270E and TN5250E sessions in hybrid X25519 + NIST FIPS 203 ML-KEM-768 encryption with zero z/OS or IBM i host changes or IPLs.</p>
+  </div>
+  <div class="card">
+    <h3><a href="/legacy-emulator-migration/">Legacy Terminal Emulator Migration Matrix</a></h3>
+    <p>Technical session-profile, keyboard-map, VBA macro, and EHLLAPI/WinHLLAPI compatibility matrix for replacing Reflection, Rocket BlueZone, IBM PCOMM, Rumba, TN3270 Plus, ZOC, TTWin, and Flex.</p>
+  </div>
+  <div class="card">
+    <h3><a href="/macos-linux-mainframe-client/">Native macOS &amp; Linux 3270 / 5250 Clients</a></h3>
+    <p>Universal Apple Silicon macOS and Linux x64/ARM64 TN3270E &amp; TN5250E deployment guide, Jamf Pro MDM managed preferences, and Citrix/VDI retirement reference.</p>
+  </div>
+</div>
+
+<h2>Core Protocol, Security &amp; Commercial Documentation</h2>
+<ul>
+  <li><a href="https://wndsoftware.com/">Mainframe Terminal Emulator Overview (WND Software)</a>: Unified desktop and browser terminal access from $62 down to $10.75 per user per year (<a href="https://wndsoftware.com/pricing">published volume pricing schedule</a>).</li>
+  <li><a href="https://wndsoftware.com/3270-terminal-emulator">3270 Terminal Emulator &amp; TN3270E Client</a>: Model 2/3/4/5 (24x80 to 62x160), TN3270E RFC 2355, LU1/LU3 SCS and DSC host printing, IND$FILE file transfer, APL/DBCS code pages, and 32-bit/64-bit EHLLAPI.</li>
+  <li><a href="https://wndsoftware.com/5250-emulator-windows">5250 Terminal Emulator for IBM i &amp; AS/400</a> and <a href="https://wndsoftware.com/ibm-i">IBM i Access Overview</a>: TN5250E display and 3812 printer emulation without Java runtime dependencies.</li>
+  <li><a href="https://wndsoftware.com/browser">WND Gateway Zero-Footprint HTML5 Browser Terminal</a> &amp; <a href="https://wndsoftware.com/browser-terminal-security">Browser Terminal Security Architecture</a>: Self-hosted web terminal gateway with SAML 2.0, OIDC SSO, MFA, and RACF PassTickets.</li>
+  <li><a href="https://wndsoftware.com/security-review">CSO Security Review Packet &amp; SPDX SBOM</a> and <a href="https://wndsoftware.com/terminal-emulator-security">Terminal Emulator Security Hardening</a>.</li>
+  <li><a href="https://wndsoftware.com/best-terminal-emulation-software">Best Terminal Emulation Software Comparison (2026)</a>: Side-by-side architectural evaluation across enterprise and desktop terminal emulators.</li>
+</ul>
+
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>Published by <a href="https://wndsoftware.com/">WND Software LLC</a> (5900 Balcones Dr, STE 100, Austin, TX 78731). Public signed binary releases, SHA-256 digests, package manager manifests, and protocol documentation for <a href="https://wndsoftware.com/product">WND Terminal</a>, <a href="https://wndsoftware.com/browser">WND Gateway</a>, and <a href="https://wndsoftware.com/post-quantum">WND Quantum Relay</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

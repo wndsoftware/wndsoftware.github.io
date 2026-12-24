@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mainframe Terminal Emulator Migration Matrix (Reflection, BlueZone, PCOMM, ZOC, TTWin) | WND Software</title>
+  <meta name="description" content="Session profile, keyboard map, VBA macro, and EHLLAPI migration reference from Reflection, BlueZone, PCOMM, Rumba, TN3270 Plus, ZOC, TTWin, and Flex to WND Terminal.">
+  <link rel="canonical" href="https://wndsoftware.github.io/legacy-emulator-migration/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mainframe Terminal Emulator Migration Matrix (Reflection, BlueZone, PCOMM, ZOC, TTWin) | WND Software">
+  <meta property="og:description" content="Session profile, keyboard map, VBA macro, and EHLLAPI migration reference from Reflection, BlueZone, PCOMM, Rumba, TN3270 Plus, ZOC, TTWin, and Flex to WND Terminal.">
+  <meta property="og:url" content="https://wndsoftware.github.io/legacy-emulator-migration/">
+  <link rel="stylesheet" href="/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Enterprise Mainframe Terminal Emulator Migration & Profile Compatibility Matrix",
+  "description": "Technical comparison and automated session/keymap/macro migration reference from Reflection, Rocket BlueZone, IBM PCOMM, Rumba, HostExplorer, TN3270 Plus, ZOC, TTWin, and Flex to WND Terminal.",
+  "author": {
+    "@type": "Organization",
+    "name": "WND Software LLC",
+    "url": "https://wndsoftware.com/"
+  }
+}
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="/"><span class="dot"></span>WND Software Technical Reference</a>
+      <nav class="nav-links" aria-label="Technical specifications">
+        <a href="/">Releases &amp; Manifests</a>
+        <a href="/post-quantum-tn3270e/">Post-Quantum TN3270E</a>
+        <a href="/legacy-emulator-migration/">Emulator Migration Matrix</a>
+        <a href="/macos-linux-mainframe-client/">macOS &amp; Linux Clients</a>
+        <a href="https://wndsoftware.com/">wndsoftware.com</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+
+<h1>Enterprise Mainframe Terminal Emulator Migration &amp; Compatibility Matrix</h1>
+<p class="lead">Technical file-format, keyboard-map, macro, and 32-bit/64-bit EHLLAPI compatibility reference for migrating enterprise terminal fleets to <a href="https://wndsoftware.com/">WND Terminal</a> (<a href="https://wndsoftware.com/switch">enterprise switching program</a>).</p>
+
+<h2>1. Supported Incumbent Session &amp; Keymap Formats</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Incumbent Terminal Emulator</th>
+      <th>Imported Artifacts &amp; Automation Interfaces</th>
+      <th>Detailed Side-by-Side Comparison</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Micro Focus / OpenText Reflection Desktop</strong> (and Attachmate EXTRA!)</td>
+      <td><code>.rd3x</code>, <code>.rd5x</code>, <code>.rdox</code>, <code>.edp</code> session profiles, custom keyboard maps, Ribbon/hotspot layouts, VBA &amp; Reflection Basic macros, EHLLAPI / WinHLLAPI DLL bridge</td>
+      <td><a href="https://wndsoftware.com/compare-reflection">WND Terminal vs. Micro Focus Reflection</a> &amp; <a href="https://wndsoftware.com/compare-extra">vs. Attachmate EXTRA!</a></td>
+    </tr>
+    <tr>
+      <td><strong>Rocket Terminal Emulator (BlueZone) &amp; Secure Host Access</strong></td>
+      <td><code>.zmd</code>, <code>.zmf</code>, <code>.bzs</code> profiles, BlueZone ScriptHost / VBScript automation, HLLAPI DLL drop-in compatibility, central web/desktop distribution</td>
+      <td><a href="https://wndsoftware.com/compare-bluezone">WND Terminal vs. Rocket BlueZone</a> &amp; <a href="https://wndsoftware.com/compare-rocket-secure-host-access">vs. Rocket Secure Host Access</a></td>
+    </tr>
+    <tr>
+      <td><strong>IBM Personal Communications (PCOMM) &amp; IBM i ACS</strong></td>
+      <td><code>.ws</code> workstation profiles, <code>.kmp</code> keyboard maps, <code>.mac</code> macro scripts, PCSHLL32.DLL / EHLAPI32.DLL compatibility, 5250 <code>.hod</code> profiles</td>
+      <td><a href="https://wndsoftware.com/compare-pcomm">WND Terminal vs. IBM PCOMM</a> &amp; <a href="https://wndsoftware.com/compare-acs">vs. IBM i Access Client Solutions</a></td>
+    </tr>
+    <tr>
+      <td><strong>Micro Focus Rumba+ &amp; OpenText HostExplorer</strong></td>
+      <td>Rumba 3270/5250 display &amp; printer profiles, HostExplorer <code>.hep</code> profiles, HLLAPI automation scripts</td>
+      <td><a href="https://wndsoftware.com/compare-rumba">WND Terminal vs. Micro Focus Rumba</a> &amp; <a href="https://wndsoftware.com/compare-hostexplorer">vs. OpenText HostExplorer</a></td>
+    </tr>
+    <tr>
+      <td><strong>EmTec ZOC Terminal</strong></td>
+      <td>Upgrades single-user Windows/macOS SSH &amp; TN3270 desktop installs ($79.99/seat) to fleet-governed Windows, macOS, Linux, and self-hosted HTML5 browser access with RUM, AI, and post-quantum TLS ($62 down to $10.75/user/yr)</td>
+      <td><a href="https://wndsoftware.com/compare-zoc">WND Terminal vs. ZOC Terminal</a></td>
+    </tr>
+    <tr>
+      <td><strong>Turbosoft TTWin 4 &amp; TTerm Connect</strong></td>
+      <td>Replaces Windows-only TTWin 4 and separate TTerm server licensing with unified Windows, native Apple Silicon macOS, Linux, and WND Gateway browser access</td>
+      <td><a href="https://wndsoftware.com/compare-ttwin">WND Terminal vs. Turbosoft TTWin 4 &amp; TTerm</a></td>
+    </tr>
+    <tr>
+      <td><strong>FlexSoftware Flex Terminal Emulator</strong></td>
+      <td>Replaces Windows-only .NET/WPF client deployments with cross-platform Windows, macOS, Linux, and browser access, NIST ML-KEM post-quantum security, and published volume pricing</td>
+      <td><a href="https://wndsoftware.com/compare-flex">WND Terminal vs. Flex Terminal Emulator</a></td>
+    </tr>
+    <tr>
+      <td><strong>SDI TN3270 Plus, Vista tn3270, Mocha TN3270 &amp; x3270</strong></td>
+      <td><code>.tps</code> profiles, <code>.ses</code> sessions, and x3270 resource mappings upgraded to centrally governed MSI/Jamf/Linux packages with 24x7 enterprise SLA support</td>
+      <td><a href="https://wndsoftware.com/compare-tn3270-plus">vs. TN3270 Plus</a> | <a href="https://wndsoftware.com/compare-vista-tn3270">vs. Vista tn3270</a> | <a href="https://wndsoftware.com/compare-mocha">vs. Mocha TN3270</a> | <a href="https://wndsoftware.com/compare-x3270">vs. x3270</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>2. TCO &amp; Renewal Calculator</h2>
+<p>Compare multi-year maintenance renewals against <a href="https://wndsoftware.com/pricing">WND Software's published volume pricing</a> ($62 down to $10.75 per user per year) or review the <a href="https://wndsoftware.com/best-terminal-emulation-software">2026 Enterprise Terminal Emulation Software Buyer's Guide</a>.</p>
+
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>Published by <a href="https://wndsoftware.com/">WND Software LLC</a> (5900 Balcones Dr, STE 100, Austin, TX 78731). Public signed binary releases, SHA-256 digests, package manager manifests, and protocol documentation for <a href="https://wndsoftware.com/product">WND Terminal</a>, <a href="https://wndsoftware.com/browser">WND Gateway</a>, and <a href="https://wndsoftware.com/post-quantum">WND Quantum Relay</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

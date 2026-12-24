@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>3.11</MASTER_PAD_VERSION>
+    <MASTER_PAD_INFO>Portable Application Description (PAD) for WND Terminal</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>WND Software LLC</Company_Name>
+    <Address_1>5900 Balcones Dr, STE 100</Address_1>
+    <City_Town>Austin</City_Town>
+    <State_Province>TX</State_Province>
+    <Zip_Postal_Code>78731</Zip_Postal_Code>
+    <Country>United States</Country>
+    <Company_WebSite_URL>https://wndsoftware.com</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_First_Name>Albert</Author_First_Name>
+      <Author_Last_Name>Joseph</Author_Last_Name>
+      <Author_Email>aj@wndsoftware.com</Author_Email>
+      <Contact_First_Name>Albert</Contact_First_Name>
+      <Contact_Last_Name>Joseph</Contact_Last_Name>
+      <Contact_Email>aj@wndsoftware.com</Contact_Email>
+    </Contact_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>WND Terminal</Program_Name>
+    <Program_Version>1.0.927</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>15</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>62.00</Program_Cost_Dollars>
+    <Program_Type>Shareware</Program_Type>
+    <Program_Release_Status>Major Update</Program_Release_Status>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>Win10,Win11,WinServer,MacOSX,Linux</Program_OS_Support>
+    <Program_Language>English,German,Spanish,French,Japanese,Korean,Hebrew</Program_Language>
+    <Program_System_Requirements>Windows 10/11 x64, macOS 11+ (Apple Silicon or Intel), or Linux x64/ARM64</Program_System_Requirements>
+    <Program_Category_Class>Network &amp; Internet::Terminal &amp; Telnet Clients</Program_Category_Class>
+    <File_Info>
+      <File_Size_Bytes>18648704</File_Size_Bytes>
+      <File_Size_K>18211</File_Size_K>
+      <File_Size_MB>18.65</File_Size_MB>
+    </File_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>mainframe terminal emulator, 3270 terminal emulator, TN3270E, TN3270 emulator, 5250 terminal emulator, IBM i emulator, AS400 emulator, VT220, Unisys T27, post-quantum encryption, ML-KEM, EHLLAPI, Reflection replacement, BlueZone alternative, PCOMM, ZOC, TTWin</Keywords>
+      <Char_Desc_45>Enterprise 3270, 5250 &amp; VT terminal emulator</Char_Desc_45>
+      <Char_Desc_80>Mainframe 3270 (TN3270E), IBM i 5250, VT &amp; Unisys terminal emulator + ML-KEM</Char_Desc_80>
+      <Char_Desc_250>Native Windows, macOS, Linux, and HTML5 browser mainframe terminal emulator for IBM Z (3270/TN3270E), IBM i (5250/TN5250E), DEC VT, and Unisys hosts with automatic legacy profile migration, local AI, zero-MIPS RUM, and NIST ML-KEM post-quantum TLS.</Char_Desc_250>
+      <Char_Desc_450>WND Terminal is a native Windows 10/11, macOS Apple Silicon, Linux, and HTML5 browser mainframe terminal emulator for IBM Z (3270/TN3270E), IBM i and AS/400 (5250/TN5250E), DEC VT100-VT525, and Unisys T27/UTS systems. It imports Reflection, Rocket BlueZone, IBM PCOMM, Rumba, and TN3270 Plus profiles automatically, supports EHLLAPI, IND$FILE, LU1/LU3 printing, SAML/OIDC SSO, RACF PassTickets, Ask WND AI, and NIST FIPS 203 ML-KEM post-quantum TLS.</Char_Desc_450>
+      <Char_Desc_2000>WND Terminal by WND Software LLC is an enterprise mainframe terminal emulator, 3270 terminal emulator (TN3270 / TN3270E client), 5250 terminal emulator (IBM i and AS/400 TN5250E), DEC VT100/VT220/VT420/VT525 terminal emulator, and Unisys T27/UTS client for Windows 10/11, macOS (Apple Silicon and Intel), Linux, and self-hosted HTML5 web browser access via WND Gateway. Built as a drop-in replacement for Micro Focus Reflection Desktop, Rocket BlueZone and Secure Host Access, IBM Personal Communications (PCOMM), Micro Focus Rumba, OpenText HostExplorer, SDI TN3270 Plus, ZOC Terminal, and Turbosoft TTWin, it imports existing session profiles, keyboard maps, and VBA macros automatically. Includes 32-bit and 64-bit EHLLAPI / WinHLLAPI, IND$FILE file transfer, LU1/LU3 SCS and DSC host printing, SAML 2.0 and OIDC SSO, RACF PassTickets, Group Policy ADMX and Jamf MDM locking, zero-MIPS Real User Monitoring, local Ask WND screen explanation, and NIST FIPS 203 ML-KEM post-quantum encryption with zero z/OS IPLs. Free Personal &amp; Home-Lab edition for unmanaged personal computers, 30-day enterprise trial, and volume pricing from $62 down to $10.75 per user per year.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://wndsoftware.com/3270-terminal-emulator</Application_Info_URL>
+      <Application_Order_URL>https://wndsoftware.com/pricing</Application_Order_URL>
+      <Application_Screenshot_URL>https://wndsoftware.com/img/features/wnd-multi-device-hero.png</Application_Screenshot_URL>
+      <Application_Icon_URL>https://wndsoftware.com/img/wnd-software-logo.png</Application_Icon_URL>
+      <Application_XML_File_URL>https://wndsoftware.github.io/wnd-terminal-pad.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://github.com/wndsoftware/terminal-releases/releases/download/v1.0.927/WND-Terminal-Windows-setup.exe</Primary_Download_URL>
+      <Secondary_Download_URL>https://github.com/wndsoftware/terminal-releases/releases/download/v1.0.927/WND-Terminal-Windows.msi</Secondary_Download_URL>
+      <Additional_Download_URL_1>https://github.com/wndsoftware/terminal-releases/releases/download/v1.0.927/WND-Terminal-Mac.dmg</Additional_Download_URL_1>
+    </Download_URLs>
+  </Web_Info>
+</XML_DIZ_INFO>
